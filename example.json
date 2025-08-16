@@ -1,0 +1,13 @@
+[
+    {
+        "presentCode": 1,
+        "title": "gnusie`s treasures",
+        "body": "a little gift from mr little gnusie that she hacked just for u UWU. Use wisely.",
+        "createdAt": 1574529411,
+        "items": [
+            {"itemId": 23, "itemCategory": 0, "amount": 1000000, "title": "Catfood"},
+            {"itemId": 22, "itemCategory": 0, "amount": 9999999, "title": "Rare Ticket"},
+			{"itemId": 21, "itemCategory": 0, "amount": 9999999, "title": "cat Ticket"},
+        ],
+    }
+]
